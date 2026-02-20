@@ -1,12 +1,8 @@
 # Cliff Rock Labs
 
-**Building autonomous systems for the solo founder era.**
+**Building AI-powered SaaS products.**
 
 ---
-
-## 🎯 Our Mission
-
-We create software that does the work — not just tells you how to do it. Products that automate repetitive tasks, learn from your behavior, and get better over time.
 
 ## 🚀 Products
 
@@ -18,7 +14,7 @@ Turn any YouTube channel into a searchable, organized knowledge base. Full trans
 
 ---
 
-## 🛠️ Our Stack
+## 🛠️ Tech Stack
 
 - **Frontend:** Next.js, React, TypeScript, Tailwind CSS
 - **Backend:** Node.js, Supabase (PostgreSQL), Edge Functions
@@ -28,28 +24,10 @@ Turn any YouTube channel into a searchable, organized knowledge base. Full trans
 
 ---
 
-## 📖 Philosophy
-
-We believe in:
-- **Autonomous over assistive** — Software should execute, not just suggest
-- **Simple over clever** — The best tool is the one you actually use
-- **Solo-founder first** — Built for individuals who need to move fast
-- **Recursive improvement** — Systems that learn and get better over time
-
----
-
-## 🤝 Contributing
-
-Most of our repos are open to issues and PRs. Check individual repo guidelines for details.
-
----
-
 ## 📬 Contact
 
-- **Website:** [cliffrocklabs.com](https://cliffrocklabs.com) *(coming soon)*
-- **Twitter:** [@cliffrocklabs](https://twitter.com/cliffrocklabs) *(coming soon)*
 - **Email:** hello@cliffrocklabs.com
 
 ---
 
-**Founded 2026 • Building in public**
+**Founded 2026**
