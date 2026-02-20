@@ -46,9 +46,9 @@ Most of our repos are open to issues and PRs. Check individual repo guidelines f
 
 ## 📬 Contact
 
-- **Website:** [cliffrrocklabs.com](https://cliffrrocklabs.com) *(coming soon)*
-- **Twitter:** [@cliffrrocklabs](https://twitter.com/cliffrrocklabs) *(coming soon)*
-- **Email:** hello@cliffrrocklabs.com
+- **Website:** [cliffrocklabs.com](https://cliffrocklabs.com) *(coming soon)*
+- **Twitter:** [@cliffrocklabs](https://twitter.com/cliffrocklabs) *(coming soon)*
+- **Email:** hello@cliffrocklabs.com
 
 ---
 
